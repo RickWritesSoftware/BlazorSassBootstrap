@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BootstrapStarter.Client/BootstrapStarter.Client.csproj" />
+  <Project Path="BootstrapStarter/BootstrapStarter.csproj" />
+</Solution>

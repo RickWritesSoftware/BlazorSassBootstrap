@@ -1,0 +1,23 @@
+{
+  "name": "bootstrapstarter",
+  "version": "1.0.0",
+  "description": "Blazor Server Project with Bootstrap Sass cusomtization",
+  "scripts": {
+    "build-css": "sass wwwroot/scss/custom.scss wwwroot/css/bootstrap-custom.css --style compressed --source-map",
+    "build-css-dev": "sass wwwroot/scss/custom.scss wwwroot/css/bootstrap-custom.css --style expanded --source-map",
+    "watch-css": "sass --watch wwwroot/scss/custom.scss:wwwroot/css/bootstrap-custom.css --style expanded --source-map --poll",
+    "postinstall": "copyfiles -u 1 node_modules/bootstrap/dist/js/bootstrap.bundle.min.js wwwroot/js"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.0",
+    "copyfiles": "^2.4.1",
+    "sass": "^1.69.0"
+  },
+  "keywords": [
+    "blazor",
+    "bootstrap",
+    "sass"
+  ],
+  "author": "Rick",
+  "license": "ISC"
+}
