@@ -32,33 +32,278 @@ $dark: #212529;
     // Your custom navbar styles
 }
 
-.bg-blue-100{
-    background-color: $blue-100;
+
+//Custom Background Color Classes
+
+//Primary
+
+.bg-primary-100 {
+    background-color: tint-color($primary, 80%);
 }
-.bg-blue-200 {
-    background-color: $blue-200;
+
+.bg-primary-200 {
+    background-color: tint-color($primary, 60%);
 }
-.bg-blue-300 {
-    background-color: $blue-300;
+
+.bg-primary-300 {
+    background-color: tint-color($primary, 40%);
 }
-.bg-blue-400 {
-    background-color: $blue-400;
+
+.bg-primary-400 {
+    background-color: tint-color($primary, 20%);
 }
-.bg-blue-500 {
-    background-color: $blue-500;
+
+.bg-primary-500 {
+    background-color: $primary;
 }
-.bg-blue-600 {
-    background-color: $blue-600;
+
+.bg-primary-600 {
+    background-color: shade-color($primary, 20%);
 }
-.bg-blue-700 {
-    background-color: $blue-700;
+
+.bg-primary-700 {
+    background-color: shade-color($primary, 40%);
 }
-.bg-blue-800 {
-    background-color: $blue-800;
+
+.bg-primary-800 {
+    background-color: shade-color($primary, 60%);
 }
-.bg-blue-900 {
-    background-color: $blue-900;
+
+.bg-primary-900 {
+    background-color: shade-color($primary, 80%);
 }
+
+//Secondary
+
+.bg-secondary-100 {
+    background-color: tint-color($secondary, 80%);
+}
+
+.bg-secondary-200 {
+    background-color: tint-color($secondary, 60%);
+}
+
+.bg-secondary-300 {
+    background-color: tint-color($secondary, 40%);
+}
+
+.bg-secondary-400 {
+    background-color: tint-color($secondary, 20%);
+}
+
+.bg-secondary-500 {
+    background-color: $secondary;
+}
+
+.bg-secondary-600 {
+    background-color: shade-color($secondary, 20%);
+}
+
+.bg-secondary-700 {
+    background-color: shade-color($secondary, 40%);
+}
+
+.bg-secondary-800 {
+    background-color: shade-color($secondary, 60%);
+}
+
+.bg-secondary-900 {
+    background-color: shade-color($secondary, 80%);
+}
+
+
+//Success
+
+.bg-success-100 {
+    background-color: tint-color($success, 80%);
+}
+
+.bg-success-200 {
+    background-color: tint-color($success, 60%);
+}
+
+.bg-success-300 {
+    background-color: tint-color($success, 40%);
+}
+
+.bg-success-400 {
+    background-color: tint-color($success, 20%);
+}
+
+.bg-success-500 {
+    background-color: $success;
+}
+
+.bg-success-600 {
+    background-color: shade-color($success, 20%);
+}
+
+.bg-success-700 {
+    background-color: shade-color($success, 40%);
+}
+
+.bg-success-800 {
+    background-color: shade-color($success, 60%);
+}
+
+.bg-success-900 {
+    background-color: shade-color($success, 80%);
+}
+
+//Info
+
+.bg-info-100 {
+    background-color: tint-color($info, 80%);
+}
+
+.bg-info-200 {
+    background-color: tint-color($info, 60%);
+}
+
+.bg-info-300 {
+    background-color: tint-color($info, 40%);
+}
+
+.bg-info-400 {
+    background-color: tint-color($info, 20%);
+}
+
+.bg-info-500 {
+    background-color: $info;
+}
+
+.bg-info-600 {
+    background-color: shade-color($info, 20%);
+}
+
+.bg-info-700 {
+    background-color: shade-color($info, 40%);
+}
+
+.bg-info-800 {
+    background-color: shade-color($info, 60%);
+}
+
+.bg-info-900 {
+    background-color: shade-color($info, 80%);
+}
+
+
+//Warning
+
+.bg-warning-100 {
+    background-color: tint-color($warning, 80%);
+}
+
+.bg-warning-200 {
+    background-color: tint-color($warning, 60%);
+}
+
+.bg-warning-300 {
+    background-color: tint-color($warning, 40%);
+}
+
+.bg-warning-400 {
+    background-color: tint-color($warning, 20%);
+}
+
+.bg-warning-500 {
+    background-color: $warning;
+}
+
+.bg-warning-600 {
+    background-color: shade-color($warning, 20%);
+}
+
+.bg-warning-700 {
+    background-color: shade-color($warning, 40%);
+}
+
+.bg-warning-800 {
+    background-color: shade-color($warning, 60%);
+}
+
+.bg-warning-900 {
+    background-color: shade-color($warning, 80%);
+}
+
+//Danger
+
+.bg-danger-100 {
+    background-color: tint-color($danger, 80%);
+}
+
+.bg-danger-200 {
+    background-color: tint-color($danger, 60%);
+}
+
+.bg-danger-300 {
+    background-color: tint-color($danger, 40%);
+}
+
+.bg-danger-400 {
+    background-color: tint-color($danger, 20%);
+}
+
+.bg-danger-500 {
+    background-color: $danger;
+}
+
+.bg-danger-600 {
+    background-color: shade-color($danger, 20%);
+}
+
+.bg-danger-700 {
+    background-color: shade-color($danger, 40%);
+}
+
+.bg-danger-800 {
+    background-color: shade-color($danger, 60%);
+}
+
+.bg-danger-900 {
+    background-color: shade-color($danger, 80%);
+}
+
+//Gray
+
+.bg-gray-100 {
+    background-color: $gray-100;
+}
+
+.bg-gray-200 {
+    background-color: $gray-200;
+}
+
+.bg-gray-300 {
+    background-color: $gray-300;
+}
+
+.bg-gray-400 {
+    background-color: $gray-400;
+}
+
+.bg-gray-500 {
+    background-color: $gray-500;
+}
+
+.bg-gray-600 {
+    background-color: $gray-600;
+}
+
+.bg-gray-700 {
+    background-color: $gray-700;
+}
+
+.bg-gray-800 {
+    background-color: $gray-800;
+}
+
+.bg-gray-900 {
+    background-color: $gray-900;
+}
+
+
 
 
 custom-card {
