@@ -1,5 +1,30 @@
 ﻿@inherits LayoutComponentBase
 
+<HxNavbar ColorMode="ColorMode.Light" Color="ThemeColor.Primary" CssClass="mt-3">
+	<HxNavbarBrand>HAVIT Navbar</HxNavbarBrand>
+	<HxNavbarToggler />
+	<HxNavbarCollapse>
+		<HxNav CssClass="me-auto mb-2 mb-lg-0">
+			<HxNavLink Href="/components/HxNavbar">Home</HxNavLink>
+			<HxNavLink Href="#">Link</HxNavLink>
+			<HxDropdown>
+				<HxDropdownToggleElement ElementName="a" Caret="true" role="button">Dropdown</HxDropdownToggleElement>
+				<HxDropdownMenu>
+					<HxDropdownItemNavLink Href="#">Action</HxDropdownItemNavLink>
+					<HxDropdownItemNavLink Href="#">Another action</HxDropdownItemNavLink>
+					<HxDropdownDivider />
+					<HxDropdownItemNavLink Href="#">Something else here</HxDropdownItemNavLink>
+				</HxDropdownMenu>
+			</HxDropdown>
+			<HxNavLink Enabled="false">Disabled</HxNavLink>
+		</HxNav>
+		<div class="d-flex">
+			<HxInputText CssClass="me-2" Placeholder="Search" @bind-Value="@query" />
+			<HxSubmit Color="ThemeColor.Light" Outline="true">Search</HxSubmit>
+		</div>
+	</HxNavbarCollapse>
+</HxNavbar>
+
 <div class="page">
     <div class="sidebar">
         <NavMenu />
@@ -21,3 +46,7 @@
     <a href="." class="reload">Reload</a>
     <span class="dismiss">🗙</span>
 </div>
+
+@code {
+	private string query = String.Empty;
+}

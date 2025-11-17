@@ -1,5 +1,6 @@
 using BootstrapStarter.Client.Pages;
 using BootstrapStarter.Components;
+using Havit.Blazor.Components.Web;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,6 +8,8 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents()
     .AddInteractiveWebAssemblyComponents();
+
+builder.Services.AddHxServices();
 
 var app = builder.Build();
 
